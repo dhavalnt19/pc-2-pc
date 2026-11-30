@@ -145,7 +145,7 @@ PowerShell: `.\start.bat chat <relay_address> 9000 <peer_public_key>`
 Don't type the `<` `>` brackets. Example:
 
 ```
-./start.sh chat 192.168.1.25 9000 74c34c1b03ea31fac90bf77f6fbfa68c1c2466e884f196ee1435b9b6b2ed570a
+./start.sh chat 192.168.1.xx XXXX 74c34c1b03ea31fac90bf77f6fbfa68c1c2466e884f196ee1435bxxxxxxxxx
 ```
 
 ### Step 3: Wait for authentication, then type
@@ -206,8 +206,8 @@ The address is where the **relay** runs, not necessarily your own PC.
 
 | Platform | Command |
 |---|---|
-| 🍎 macOS / 🐧 Linux | `nc -vz <relay_address> 9000` |
-| 🪟 Windows PowerShell | `Test-NetConnection <relay_address> -Port 9000` |
+| 🍎 macOS / 🐧 Linux | `nc -vz <relay_address> xxxx` |
+| 🪟 Windows PowerShell | `Test-NetConnection <relay_address> -Port xxxx` |
 
 ---
 
@@ -216,7 +216,7 @@ The address is where the **relay** runs, not necessarily your own PC.
 <details>
 <summary><code>[cannot reach relay ... - Name or service not known]</code></summary>
 
-The relay address is not a real address. Use an IP like `192.168.1.25`, not a placeholder word.
+The relay address is not a real address. Use an IP like `192.168.1.xxx`, not a placeholder word.
 </details>
 
 <details>
